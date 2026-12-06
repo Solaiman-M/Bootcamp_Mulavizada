@@ -1,0 +1,24 @@
+========================================
+               KABOB DELI
+========================================
+Date: 12/04/2026 10:53:45 AM
+----------------------------------------
+ORDER DETAILS
+----------------------------------------
+MEDIUM Chapli Kabob
+RiceAfghan Qabili Palaw
+Regular Add-ons: Tomato, Lettuce, Salad
+Sauces: Green Chutney, Green Chutney, Red Hot Chutney, Red Hot Chutney, BBQ, BBQ
+Premium Add-ons: 2 x Extra Qabili Palaw
+Price: $19.99
+----------------------------------------
+LARGE Doogh
+Price: $3.49
+----------------------------------------
+Afghan Bolani
+Price: $4.99
+----------------------------------------
+TOTAL: $28.47
+========================================
+          THANK YOU FOR YOUR ORDER!
+========================================

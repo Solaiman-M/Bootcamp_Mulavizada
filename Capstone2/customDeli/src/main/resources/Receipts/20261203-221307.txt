@@ -1,0 +1,21 @@
+========================================
+               KABOB DELI
+========================================
+Date: 12/03/2026 10:13:07 PM
+----------------------------------------
+ORDER DETAILS
+----------------------------------------
+LARGE Lamb Kabob
+RiceAfghan Qabili Palaw
+ Regular Add-ons: Onion, Cucumber, Tomato
+Sauces: BBQ, Green Chutney
+Premium Add-ons: 2 x Extra Beef Kabob
+Price: $25.99
+----------------------------------------
+SMALLJuice
+Price: $2.49
+----------------------------------------
+TOTAL: $28.48
+========================================
+          THANK YOU FOR YOUR ORDER!
+========================================
